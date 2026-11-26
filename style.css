@@ -60,3 +60,7 @@
 @media(prefers-reduced-motion:reduce){
   .service-card:hover,.js .service-card.visible:hover,.service-card:hover .service-icon,.btn:hover,.floating:hover{transform:none}
 }
+
+/* Identidade original no selo orgânico da seção institucional. */
+.medallion-logo{display:block;width:78%;height:auto;object-fit:contain;mix-blend-mode:multiply;position:relative;z-index:1}
+@media(max-width:760px){.medallion-logo{width:82%}}
